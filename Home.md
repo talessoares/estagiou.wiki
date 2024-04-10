@@ -14,6 +14,6 @@
 
 [**3. Verificação**]()
 
-* [3.1 Tabela de priorização de requisitos]()
+* [3.1 Tabela de priorização de requisitos](https://github.com/talessoares/estagiou/wiki/Tabela-de-Priorização-dos-Requisitos)
 
 [**4. Especificação dos casos de teste**]()
