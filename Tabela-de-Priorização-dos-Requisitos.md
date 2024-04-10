@@ -19,10 +19,11 @@ Status = qual a situação do requisito no projeto
 | 7  | Visualizar inscrições (aluno)                          | 1                    | Não iniciado          |
 | 8  | Receber inscrições (empresa)                           | 1                    | Não iniciado          |
 | 9  | Encerrar vagas (empresa)                               | 1                    | Não iniciado          |
-| 10 | Contatar aluno (empresa)                               | 1                    | Não iniciado          |
-| 11 | Gerar boletim de freqûencia (aluno)                    | 1                    | Não iniciado          |
-| 12 | Filtrar vagas por período de adesão                    | 2                    | Não iniciado          |
-| 13 | Filtrar vagas por cusro                                | 2                    | Não iniciado          |
-| 14 | Alerta por novas vagas adicionadas                     | 3                    | Não iniciado          |
-| 15 | Verificar conta por email                              | 3                    | Não iniciado          |
+| 10 | Enviar informações por vídeo (aluno)                   | 1                    | Não iniciado          |
+| 11 | Enviar informações por imagem (aluno)                  | 1                    | Não iniciado          |
+| 12 | Gerar boletim de freqûencia (aluno)                    | 1                    | Não iniciado          |
+| 13 | Filtrar vagas por período de adesão                    | 2                    | Não iniciado          |
+| 14 | Filtrar vagas por cusro                                | 2                    | Não iniciado          |
+| 15 | Alerta por novas vagas adicionadas                     | 3                    | Não iniciado          |
+| 16 | Verificar conta por email                              | 3                    | Não iniciado          |
 
