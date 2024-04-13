@@ -8,7 +8,7 @@
 
 * [1.3. Técnicas de Elicitação de Requisitos]()
 
-   * [1.3.1 MoSCoW]()
+   * [1.3.1 MoSCoW](https://github.com/talessoares/estagiou/wiki/MoSCoW)
 
 [**2. Requisitos**]()
 
