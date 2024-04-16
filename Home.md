@@ -12,6 +12,10 @@
 
 [**2. Requisitos**]()
 
+* [2.1 Diagramas]()
+  
+   * [2.1.1 Diagrama Conceitual]()
+
 [**3. Verificação**]()
 
 * [3.1 Tabela de priorização de requisitos](https://github.com/talessoares/estagiou/wiki/Tabela-de-Priorização-dos-Requisitos)
