@@ -4,7 +4,7 @@
 
 * [1.1 Propósito](https://github.com/talessoares/estagiou/wiki/1.1-Prop%C3%B3sito)
 
-* [1.2 Escopo]()
+* [1.2 KTH - Innovation Readiness Level](https://github.com/talessoares/estagiou/wiki/1.2-KTH-%E2%80%90-Innovation-Readiness-Level)
 
 * [1.3. Técnicas de Elicitação de Requisitos]()
 
