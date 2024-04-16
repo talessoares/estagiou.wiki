@@ -6,7 +6,7 @@
 
 * [1.2 KTH - Innovation Readiness Level](https://github.com/talessoares/estagiou/wiki/1.2-KTH-%E2%80%90-Innovation-Readiness-Level)
 
-* [1.3. Técnicas de Elicitação de Requisitos]()
+* [1.3 Técnicas de Elicitação de Requisitos]()
 
    * [1.3.1 MoSCoW](https://github.com/talessoares/estagiou/wiki/MoSCoW)
 
@@ -14,7 +14,7 @@
 
 * [2.1 Diagramas]()
   
-   * [2.1.1 Diagrama Conceitual]()
+   * [2.1.1 Diagrama Conceitual](https://github.com/talessoares/estagiou/wiki/2.1.1-Diagrama-Conceitual)
 
 [**3. Verificação**]()
 
