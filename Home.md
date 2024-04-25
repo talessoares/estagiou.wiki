@@ -9,6 +9,8 @@
 * [1.3 Técnicas de Elicitação de Requisitos]()
 
    * [1.3.1 MoSCoW](https://github.com/talessoares/estagiou/wiki/MoSCoW)
+   * [1.3.2 Personas de Usuários](https://github.com/talessoares/estagiou/wiki/1.3.2-Personas-de-Usu%C3%A1rios)
+
 
 [**2. Requisitos**]()
 
